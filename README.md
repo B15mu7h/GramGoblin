@@ -16,6 +16,7 @@ To automate the process of finding out as much information as possible about the
 1. GramGoblin needs an input file that has all tokens/chatIDs they will need to be added to a targets.txt file in the following format:
 
 /#Format: BOT_TOKEN,CHAT_ID
+
 7184920351:AAH9xL2mP8vQ4wR7tY1nB6cZ3kF5jD0sE8g,-1001948273650
 
 Add additional token/chatID combos on a. new line. 
@@ -24,4 +25,14 @@ Add additional token/chatID combos on a. new line.
 
 3. python3 GramGoblin.py targets.txt
 
-4. output file with information on all token/chatID will be added to the same directory. 
+successful execution will look like this --> 
+
+<img width="771" height="105" alt="Screenshot 2026-12-22 at 11 40 11 pm" src="https://github.com/user-attachments/assets/02627a7b-bff3-4233-a7b7-f29a8ce02f12" />
+
+
+4. output file with information on all token/chatID will be added to the same directory.
+
+tiny snippet of output -->  
+
+<img width="225" height="167" alt="Screenshot 2026-12-22 at 11 42 49 pm" src="https://github.com/user-attachments/assets/e864b25c-0417-4963-9fc8-82c55e98427f" />
+
