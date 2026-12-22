@@ -13,7 +13,7 @@ To put it simply Gram Goblin batch processes lists of token/chat pairs to map ou
 
 # How GramGoblin Works 
 
-1. GramGoblin needs an input file (named ```targets.txt```) that has all tokens/chatIDs they will need to be added to a targets.txt file in the following format:
+1. GramGoblin needs an input file (named ```targets.txt```) which includes all token/chatIDs too be enumerated. They will need to be included in the following format:
 
 <img width="474" height="63" alt="Screenshot 2026-12-23 at 1 13 14 am" src="https://github.com/user-attachments/assets/2284b698-0eba-41ac-b3f0-c7df54337583" />
 
