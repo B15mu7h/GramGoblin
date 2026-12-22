@@ -1,10 +1,6 @@
 
-
-[ GOBLIN TEA SERVICE ]
-
-Freshly scraped data, straight from the pot. ☕✨
-
 ## GramGoblin 
+WELCOME to the [ GOBLIN TEA SERVICE ] - Freshly scraped data, straight from the pot. 
 Give it a Telegram bot token and chat ID, and it’ll happily spill all the API tea ☕✨
 
 I recently came across some phishing infrastructure which was being used to exfiltrate victim data via Telegram...unfortunately Telegram tokens and chat IDs were hardcoded into the phishing page DOM (🙊). As this was being used most likely as a phishing Saas I had HUNDREDS of token/chatID combos to rifle through! 
