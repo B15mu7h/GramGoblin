@@ -13,7 +13,7 @@ To automate the process of finding out as much information as possible about the
 
 # How GramGoblin Works 
 
-1. GramGoblin needs an input file that has all tokens/chatIDs they will need to be added to a targets.txt file in the following format:
+1. GramGoblin needs an input file (named targets.txt) that has all tokens/chatIDs they will need to be added to a targets.txt file in the following format:
 
 /#Format: BOT_TOKEN,CHAT_ID
 
@@ -21,9 +21,9 @@ To automate the process of finding out as much information as possible about the
 
 Add additional token/chatID combos on a. new line. 
 
-2. chmod +x
+2. ```chmod +x
 
-3. '''python3 GramGoblin.py targets.txt
+3. ```python3 GramGoblin.py targets.txt
 
 successful execution will look like this --> 
 
