@@ -1,7 +1,4 @@
-
-<div align="center">
-  <img width="320" alt="Gram Goblin Logo" src="https://github.com/user-attachments/assets/446290b8-ca16-41c2-8bfb-40609907959e" />
-</div>
+<img width="661" height="593" alt="Screenshot 2026-12-23 at 1 03 57 am" src="https://github.com/user-attachments/assets/c7fab7b3-abe6-47a6-9cc8-32f695b07e01" />
 
 
 ## GramGoblin 
