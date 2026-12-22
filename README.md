@@ -7,9 +7,7 @@
 WELCOME to the [ GOBLIN TEA SERVICE ]&trade; - Freshly scraped data, straight from the pot. 
 Give it a Telegram bot token and chat ID, and it’ll happily spill all the API tea ☕✨
 
-I recently came across phishing infrastructure which was being used to collect victim data via Telegram...fortunately for me bot tokens and chat IDs were hardcoded into the phishing page source (🙊). As this was being used most likely as PHaaS I had HUNDREDS of token/chatID combos to rifle through! 
-
-To automate the process of finding out as much information as possible about these bots and accounts I created GramGoblin. 
+I recently came across phishing infrastructure which was being used to collect victim data via Telegram...fortunately for me bot tokens and chat IDs were hardcoded into the phishing page source (🙊). While inspecting exposed Telegram bot tokens in phishing kits is a well-known threat intel technique, manually triaging hundreds of affiliate BOT_TOKEN,CHAT_ID pairs from a PhaaS campaign quickly gets tedious. So I built Gram Goblin to automate the heavy lifting!
 
 # How GramGoblin Works 
 
