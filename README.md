@@ -23,12 +23,12 @@ To automate the process of finding out as much information as possible about the
 
 3. ```python3 GramGoblin.py targets.txt```
 
-successful execution will look like this as each combo is checked --> 
+$\color{#2ea043}{\textsf{successful execution will look like this as each combo is checked}}$ --> 
 
 <img width="771" height="105" alt="Screenshot 2026-12-22 at 11 40 11 pm" src="https://github.com/user-attachments/assets/02627a7b-bff3-4233-a7b7-f29a8ce02f12" />
 
 
-4. Output file (hotTea.json) will be added to the same directory.
+4. Output file (```hotTea.json```) will be added to the same directory.
 
 Enjoy your tea!
 
