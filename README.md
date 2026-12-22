@@ -28,9 +28,12 @@ successful execution will look like this -->
 <img width="771" height="105" alt="Screenshot 2026-12-22 at 11 40 11 pm" src="https://github.com/user-attachments/assets/02627a7b-bff3-4233-a7b7-f29a8ce02f12" />
 
 
-4. output file with information on all token/chatID will be added to the same directory.
+4. Output file (hotTea.json) will be added to the same directory.
 
 tiny snippet of output -->  
 
 <img width="225" height="167" alt="Screenshot 2026-12-22 at 11 42 49 pm" src="https://github.com/user-attachments/assets/e864b25c-0417-4963-9fc8-82c55e98427f" />
+
+<img width="522" height="538" alt="Screenshot 2026-12-23 at 1 18 15 am" src="https://github.com/user-attachments/assets/a0e04f67-4309-4110-96a9-eddb4e15f811" />
+
 
