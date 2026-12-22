@@ -3,7 +3,7 @@
 </div>
 
 
-## GramGoblin 
+## ･ﾟ: *✧･ﾟ:* ✨ Gram Goblin ✨ *:･ﾟ✧*:･ﾟ
 WELCOME to the [ GOBLIN TEA SERVICE ] - Freshly scraped data, straight from the pot. 
 Give it a Telegram bot token and chat ID, and it’ll happily spill all the API tea ☕✨
 
