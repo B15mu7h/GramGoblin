@@ -30,7 +30,7 @@ successful execution will look like this as each combo is checked -->
 
 4. Output file (hotTea.json) will be added to the same directory.
 
-Enjoy your tea!
+## Enjoy your tea!
 
 <div align="center">
   <img width="120" alt="Hot Tea" src="https://github.com/user-attachments/assets/25339c72-e75c-43a1-94e1-faf246abec49" />
