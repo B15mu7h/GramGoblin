@@ -1,4 +1,6 @@
 
+<img width="1344" height="756" alt="image_4f50c04b" src="https://github.com/user-attachments/assets/446290b8-ca16-41c2-8bfb-40609907959e" />
+
 ## GramGoblin 
 WELCOME to the [ GOBLIN TEA SERVICE ] - Freshly scraped data, straight from the pot. 
 Give it a Telegram bot token and chat ID, and it’ll happily spill all the API tea ☕✨
