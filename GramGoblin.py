@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 INPUT_FILE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("targets.txt")
-OUT_FILE = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("tg_all_reports.json")
+OUT_FILE = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("hotTea.json")
 
 if not INPUT_FILE.exists():
     sys.exit(f"Input file not found: {INPUT_FILE}")
