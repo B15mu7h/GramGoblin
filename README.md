@@ -23,7 +23,7 @@ Add additional token/chatID combos on a. new line.
 
 2. chmod +x
 
-3. python3 GramGoblin.py targets.txt
+3. '''python3 GramGoblin.py targets.txt
 
 successful execution will look like this --> 
 
